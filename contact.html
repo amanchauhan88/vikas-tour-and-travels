@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact - Mahakaal Travels</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: Arial, sans-serif;
+      /* background: url('car-bg.jpg') no-repeat center center/cover; */
+          background: url("https://images.unsplash.com/photo-1502877338535-766e1452684a?auto=format&fit=crop&w=1600&q=80") 
+        no-repeat center center/cover;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      color: white;
+      text-align: center;
+    }
+    .overlay {
+      position: absolute;
+      top: 0; left: 0;
+      width: 100%; height: 100%;
+      background: rgba(0,0,0,0.6);
+    }
+    .contact-card {
+      position: relative;
+      z-index: 2;
+      background: rgba(20,20,20,0.9);
+      padding: 25px;
+      border-radius: 15px;
+      width: 90%;
+      max-width: 380px;
+      box-shadow: 0 0 10px rgba(0, 64, 255, 0.69);
+    }
+    .logo {
+      width: 120px;
+      height: 120px;
+      border-radius: 50%;
+      border: 3px solid rgba(0, 64, 255, 0.69);
+      margin-bottom: 15px;
+    }
+    .contact-card h2 {
+      color: rgba(0, 64, 255, 0.69);
+      margin-bottom: 10px;
+    }
+    .contact-card p {
+      font-size: 16px;
+      margin: 8px 0;
+    }
+    .btn {
+      display: block;
+      text-decoration: none;
+      color: white;
+      background: rgba(0, 64, 255, 0.69);;
+      padding: 10px;
+      margin: 10px 0;
+      border-radius: 8px;
+      transition: 0.3s;
+    }
+    .btn:hover { background: black; }
+
+    /* Responsive */
+    @media (max-width: 480px) {
+      .logo { width: 90px; height: 90px; }
+      .contact-card h2 { font-size: 1.3rem; }
+      .contact-card p { font-size: 14px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="overlay"></div>
+  <div class="contact-card">
+    <!-- <img src="logo.png" alt="Vikas Travels" class="logo"> -->
+    <h2>VIKAS</h2>
+    <p><strong>Owner</strong></p>
+    <p>📞 +918303421634</p>
+    <p>📧 <a href="mailto:vs4519298@gmail.com" style="color:rgb(0, 34, 255);">vikastravels@gmail.com</a></p>
+    <p>🌐 <a href="#" target="_blank" style="color:rgb(0, 55, 255);">www.MahakaalTravels.com</a></p>
+    <p>📍 Baraulla, Sector 49, Noida</p>
+    <a href="tel:8303421634" class="btn">📞 Call Me</a>
+    <a href="https://wa.me/918303421634" class="btn">💬 WhatsApp</a>
+    <a href="mailto:vs4519298@gmail.com" class="btn">✉️ Email Me</a>
+  </div>
+</body>
+</html>
